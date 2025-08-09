@@ -1,0 +1,27 @@
+.img-wrap {
+    position: relative;
+    overflow: hidden;
+}
+
+.img-wrap img {
+    transition: opacity 0.5s ease;
+}
+
+.img-wrap:hover img {
+    opacity: 0.5;
+}
+
+.img-info {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: white;
+    text-align: center;
+    opacity: 0;
+    transition: opacity 0.5s ease;
+}
+
+.img-wrap:hover .img-info {
+    opacity: 1;
+}

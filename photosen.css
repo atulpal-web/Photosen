@@ -1,0 +1,207 @@
+@import url('https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100..700;1,100..700&display=swap');
+
+:root {
+    --BackgroundColor: #000;
+    --Greycolor: #FFFFFF80;
+    --Whitecolor: #fff;
+    --tabcolor: #20c997;
+}
+
+body {
+    font-family: "Josefin Sans", sans-serif;
+    background-color: var(--BackgroundColor) !important;
+}
+
+/* Header */
+header nav .title h1 {
+    font-size: 32px;
+    color: var(--Whitecolor);
+}
+
+.dropdown-menu:hover{
+    color:var(--Greycolor) ;
+}
+
+.nav-pills .nav-link.active,
+.nav-pills .show>.nav-link {
+    background-color: transparent !important;
+    box-shadow: none;
+    color: var(--tabcolor) !important;
+}
+
+.nav-link {
+    display: block;
+    color: var(--Greycolor) !important;
+    font-size: 12px !important;
+    text-transform: uppercase;
+    letter-spacing: .1em;
+}
+
+.nav-link:hover {
+    color: var(--tabcolor) !important;
+}
+
+.social-icons ul {
+    list-style: none;
+}
+
+.social-icons ul li a i {
+    color: var(--Greycolor);
+}
+
+.social-icons ul li a:hover i {
+    color: rgb(255, 255, 255);
+}
+.navbar-toggler-icon{
+    background-color: rgba(240, 248, 255, 0.841);
+    border-radius:10px;
+}
+
+/* main */
+.img-wrap {
+    margin-bottom: 20px;
+    overflow: hidden;
+    position: relative;
+}
+
+.img-wrap::before {
+    content: "";
+    background-color: black;
+    transition: opacity 0.5s ease;
+}
+
+.img-wrap img {
+    filter: grayscale();
+    transition: opacity 0.5s ease;
+}
+
+.img-wrap:hover img {
+    filter: none;
+    transform: scale(1.01);
+    opacity: 0.5;
+}
+
+.col-lg-4 {
+    position: relative;
+    width: 100%;
+    min-height: 1px;
+    padding-right: 15px;
+    padding-left: 15px;
+}
+
+.img-info {
+    
+    font-weight: 100;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    z-index: 2;
+    text-align: center;
+    transition: opacity 0.5s ease;
+    transform: translate(-50%, -50%);
+}
+
+.img-info h2 {
+    color: #fff;
+    font-size: 32px;
+    font-weight: 200;
+}
+
+.img-info a {
+    color: #fff;
+    border: 1px solid white;
+    border-radius: 0;
+    font-weight: 500;
+    font-weight: 300;
+}
+
+.img-info a:hover {
+    background-color: #fff;
+
+}
+
+/* footer */
+footer p {
+    color: white;
+    font-weight: 500;
+    letter-spacing: .1em;
+}
+
+/* Gallery .html */
+.gallery{
+    margin: 70px 0;
+    padding: 0 15px;
+}
+.gallery .title h2{
+    font-size: 64px;
+    letter-spacing: .05em;
+    color: #fff;
+}
+.portrait-gallery-section .img-wrap {
+    margin-bottom: 20px;
+    overflow: hidden;
+    position: relative;
+}
+
+.portrait-gallery-section .img-wrap::before {
+    content: "";
+    transition: opacity 0.5s ease;
+}
+
+.portrait-gallery-section .img-wrap img {
+    filter: grayscale();
+    transition: opacity 0.5s ease;
+}
+
+.portrait-gallery-section .img-wrap:hover img {
+    filter: brightness();
+    transform: scale(1.01);
+    
+}
+/* services */
+.title h2 {
+    font-size: 65px;
+    color: white;
+    font-family: "Josefin Sans", sans-serif;
+}
+
+.title h1 {
+    font-size: 32px;
+    color: var(--Whitecolor);
+    font-family: "Josefin Sans", sans-serif;
+
+}
+.image{
+    font-size: 80px;
+    height:320PX;
+    transform: scale(1);
+
+}
+
+.site-block-feature-7{
+    background-color: #262626;
+}
+.image p {
+    color: #777777;
+    font-size: 1.0rem;
+    line-height: 2;
+    font-weight: 400;
+    margin: 0 10px 0 10px;
+    font-family: "Josefin Sans"
+}
+.footer p{
+    color: #777;
+}
+.last{
+    color: green;
+    font-size: 20px;
+    text-decoration: none;
+    font-family: "Josefin Sans", sans-serif;;
+}
+.image i {
+    font-size: 4.5rem;
+    transition: 0.5s;
+}
+.image i:hover{
+    scale: 1.5;
+}

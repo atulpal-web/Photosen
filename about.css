@@ -1,0 +1,104 @@
+@import url('https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100..700;1,100..700&display=swap');
+
+:root {
+    --BackgroundColor: #000;
+    --Greycolor: #FFFFFF80;
+    --Whitecolor: #fff;
+    --tabcolor: #20c997;
+}
+
+body {
+    font-family: "Josefin Sans", sans-serif!important;
+    background-color: var(--BackgroundColor) !important;
+}
+
+/* Header */
+.navbar-toggler-icon{
+    background-color: rgba(240, 248, 255, 0.841);
+    border-radius:10px;
+}
+header nav .title h1 {
+    font-size: 32px;
+    color: var(--Whitecolor);
+}
+
+.nav-pills .nav-link.active,
+.nav-pills .show > .nav-link {
+    background-color: transparent !important;
+    box-shadow: none;
+    color: var(--tabcolor) !important;
+}
+
+.nav-link {
+    display: block;
+    color: var(--Greycolor) !important;
+    font-size: 12px !important;
+    text-transform: uppercase;
+    letter-spacing: .1em;
+}
+
+.nav-link:hover {
+    color: var(--tabcolor) !important;
+}
+
+.social-icons ul {
+    list-style: none;
+}
+
+.social-icons ul li a i {
+    color: var(--Greycolor);
+}
+
+.social-icons ul li a:hover i {
+    color: white;
+}
+.site-menu{
+    padding-left: 126px!important;
+}
+/* main */
+.services{
+    margin: 70px 0;
+    padding: 0 15px;
+}
+.services .title h2{
+    font-size: 64px;
+    letter-spacing: .05em;
+    color: #fff;
+    margin-bottom: 50px;
+}
+.services p{
+    color: var(--Greycolor);
+}
+.services img{
+filter: grayscale();
+transition: all .50s ease;
+}
+.services img:hover{
+    transform: scale(1.01);
+    filter: brightness();
+}
+.col-4 .card {
+    background-color: #000;
+    color: white;
+    border-radius: 0;
+}
+.col-4 .card img{
+    border-radius: 50%!important;
+    filter: grayscale();
+    
+}
+.col-4 .card img:hover{
+    filter: brightness();
+}
+.col-4 .card i{
+    color: var(--tabcolor);
+}
+.col-4 .card i:hover{
+    color: white;
+}
+/* footer */
+footer p {
+    color: white;
+    font-weight: 500;
+    letter-spacing: .1em;
+}
